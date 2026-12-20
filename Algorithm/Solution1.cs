@@ -4,6 +4,7 @@ public class Solution1
 {
     public int[] TwoSum(int[] nums, int target)
     {
+        // value, index
         var cache = new Dictionary<int, int>(16);
 
         for (var i = 0; i < nums.Length; i++)
